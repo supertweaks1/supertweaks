@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://supertweaks1.github.io/supertweaks/sitemap.xml
